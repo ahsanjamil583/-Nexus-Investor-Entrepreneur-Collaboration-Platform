@@ -1,77 +1,3 @@
-// import React, { useContext } from "react";
-// import { InternshipContext } from "../../context/Context";
-// import Navbar from "../../component/navbar/Navbar";
-// import LeftSideBar from "../../component/left-side-bar/LeftSideBar";
-// import { LuMessageCircleMore } from "react-icons/lu";
-
-// export default function Notification() {
-//   const { userDetails, user, accept, allRequests, reject } =
-//     useContext(InternshipContext);
-
-//   return (
-//     <div className="min-h-screen bg-gray-100">
-//       <Navbar />
-
-//       <div className="flex ">
-//         <LeftSideBar />
-//         <div className="">
-//           <div>
-//             <h2 className="font-bold text-2xl ml-10 mt-7">Notifications</h2>
-//             <p className="text-gray-400 ml-10 ">
-//               Stay updated with your network activity
-//             </p>
-//           </div>
-//           <div className="space-y-10 mt-5">
-//             {allRequests.length > 0
-//               ? allRequests.map((item) => (
-//                   <div
-//                     key={item._id}
-//                     className="w-[900px] h-48 shadow-xl rounded-lg shadow-gray-400 bg-white ml-10"
-//                   >
-//                     {userDetails.length > 0
-//                       ? userDetails
-//                           .filter(
-//                             (specific) =>
-//                               specific?.user?._id === item?.investor?._id
-//                           )
-//                           .map((wow) => (
-//                             <>
-//                               <div className="flex">
-//                                 <img
-//                                   src={wow?.image}
-//                                   className="w-10 h-10 object-contain rounded-full ml-12 mt-7"
-//                                 />
-//                                 <p className="font-semibold mt-8 ml-2">
-//                                   {wow?.user?.name}
-//                                 </p>
-//                                 <p className="bg-blue-300 w-16 h-6 font-bold  rounded-full mt-8 ml-2 text-center text-sm">
-//                                   new
-//                                 </p>
-//                               </div>
-//                               <p className="ml-20 mt-2 text-gray-400 text-xl font-semibold">
-//                                 Sent you a collabration request
-//                               </p>
-//                               <p className="flex">
-//                                 <LuMessageCircleMore className="text-2xl ml-20 mt-4 text-gray-400" />
-//                                 <span className="text-gray-400 mt-[14px] ml-2">
-//                                   10 minutes age
-//                                 </span>
-//                               </p>
-//                             </>
-//                           ))
-//                       : null}
-//                   </div>
-//                 ))
-//               : null}
-//           </div>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
-
-
-
 import React, { useContext } from "react";
 import { InternshipContext } from "../../context/Context";
 import Navbar from "../../component/navbar/Navbar";
@@ -89,7 +15,6 @@ export default function Notification() {
       <div className="flex flex-col lg:flex-row">
         <LeftSideBar />
         <div className="flex-1 px-4 sm:px-6 lg:px-10 mt-6 lg:mt-7">
-          {/* Header */}
           <div className="mb-6">
             <h2 className="font-bold text-2xl">Notifications</h2>
             <p className="text-gray-400 mt-1">
@@ -97,7 +22,6 @@ export default function Notification() {
             </p>
           </div>
 
-          {/* Notifications List */}
           <div className="space-y-6">
             {allRequests.length > 0
               ? allRequests.map((item) => (

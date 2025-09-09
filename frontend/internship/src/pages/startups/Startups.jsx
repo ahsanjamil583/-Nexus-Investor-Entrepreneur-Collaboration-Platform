@@ -231,7 +231,6 @@ export default function Startups() {
                               <button 
                                 onClick={(e) => {
                                   e.stopPropagation();
-                                  // Handle message functionality
                                 }}
                                 className="flex-1 px-3 py-2 border border-gray-300 rounded-lg text-sm text-gray-700 hover:bg-gray-50 transition"
                               >

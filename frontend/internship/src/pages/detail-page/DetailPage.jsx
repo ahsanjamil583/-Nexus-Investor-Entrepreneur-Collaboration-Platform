@@ -19,7 +19,6 @@ export default function DetailPage() {
   const { user } = useContext(InternshipContext);
   const navigate = useNavigate();
 
-  // simple input change
   function onHandleChange(e) {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
